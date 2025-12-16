@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("mutton.jpg");
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  padding: 20px 30px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  display: block;
+}
+nav a{
+    padding:10px 10px;
+    color:white;
+    display: block;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.order-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.order-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.order-container input, .order-container select, .order-container button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.order-container button {
+  background-color: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.order-container button:hover {
+  background-color: darkred;
+}

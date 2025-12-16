@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Your Order</title>
+  <link rel="stylesheet" href="order.css">
+  <script src="order.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="/logout">Logout</a>
+    <a href="contact us">Contact us</a>
+  </nav>
+
+  <div class="order-container">
+    <h2>Place Your Bulk Order</h2>
+    <form id="orderForm">
+      <label for="meatType">Meat Type:</label>
+      <select id="meatType" name="meatType" required>
+        <option value="">Select Meat</option>
+        <option value="chicken">Chicken</option>
+        <option value="mutton">Mutton</option>
+        <option value="fish">Fish</option>
+      </select>
+
+      <label for="quantity">Quantity (kg):</label>
+      <input type="number" id="quantity" name="quantity" required>
+
+      <label for="deliveryDate">Delivery Date:</label>
+      <input type="date" id="deliveryDate" name="deliveryDate" required>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" required>
+
+      <button type="submit">Place Order</button>
+    </form>
+    <div id="confirmation"></div>
+  </div>
+
+  <script src="order.js"></script>
+</body>
+</html>
